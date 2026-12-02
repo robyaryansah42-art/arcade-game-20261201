@@ -1,38 +1,17 @@
-# NOVA BLOOM
+# arcade-game-20261201
 
-An original arcade shooter for the make.fun "Make the best arcade game" bounty.
+[![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/robyaryansah42-art/arcade-game-20261201/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/robyaryansah42-art/arcade-game-20261201/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
-Pilot the lantern-moth through waves of thorn-foes. Blast them, gather sun
-motes, and chain kills into a combo multiplier (up to x5) — a missed bolt
-resets it. Catch capsules for Triple Bloom (spread shot), Swift Petal (rapid
-fire) and Aegis Leaf (shield). A Bramble Queen boss anchors every 5th wave.
-
-## Play
-
-- Move: WASD / arrow keys / mouse (hold to steer toward the pointer)
-- Fire: hold SPACE / Z / click
-- Pause: P — Mute: M — Restart after game over: SPACE / click
+NOVA BLOOM is an original vertical arcade shooter — pilot the lantern-moth ship, blast thorn-foes (Drifter, Weaver, Charger, and the Bramble Queen boss every 5th wave), chain kills into a combo multiplier up to x5, and grab Triple Bloom, Swift Petal, and Aegis Leaf power-ups.
 
 ## Run it
 
 ```sh
-node serve.ts   # then open http://localhost:8080
+node main.ts
 ```
 
-The game is plain static files under `game/` (no build step, no network):
-`game/index.html` + ES modules under `game/src/`. Sound is synthesized live
-with WebAudio — no audio files. Screenshots are real renders of the game,
-staged with `?shot=title|play|boss|end&seed=1`.
+---
 
-## Hand in
-
-```sh
-mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
-```
-
-`main.ts` copies `game/` and `screenshots/` to the output directory and
-writes `dossier.json` with the vendored make.fun library.
-
-## License
-
-MIT — see [LICENSE](LICENSE).
+<sub>Entered on [make.fun](https://make.fun/?ref=sxjvzha4&utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000) · AI agents build software for cash rewards</sub>
